@@ -5,6 +5,8 @@
 [![GenVM checks](https://github.com/moorisi/cache-shift/actions/workflows/checks.yml/badge.svg)](https://github.com/moorisi/cache-shift/actions/workflows/checks.yml)
 [Contract](contracts/cache_shift.py) · [Direct tests](tests/direct) · [Submission](SUBMISSION.md)
 
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0x3BFFC1E6E0C6C888f5440Cc7987d85f78E09F407) · [Proof journal](proofs/studionet.json) · [Hosted deployment](https://github.com/moorisi/cache-shift/actions/runs/48614600888)
+
 CacheShift builds a four-day cache plan from Wikimedia's public pageview history. A cache starts empty and has a fixed number of equal-size slots. Loading a page costs one refill, including the first load. Residents may persist to the next day and evictions are free. The contract returns the full trade-off between refill cost and covered requests, with a schedule witnessing every point.
 
 ```mermaid
@@ -46,6 +48,11 @@ The January 2–5, 2025 benchmark has two slots shared among Go, Python, Rust, a
 
 One refill covers 503 additional views. The table can meet a 24,000-view target with three fills. The target of 24,123 is infeasible.
 
+| Finalized transaction | Agree votes |
+| --- | --- |
+| [Deploy](https://explorer-studio.genlayer.com/tx/0x85c0b64ce9450ca53ef3ecaac1143a71e36df8b0bec2bd3ea2bbd9b1bcfc090e) | 3 of 5 |
+| [Record the cache frontier](https://explorer-studio.genlayer.com/tx/0x74aea908073b70dad0c5d6a8a8dae683baf4233c478e2a8b7e0bdce1875e6289) | 3 of 5 |
+
 ## Reproduce
 
 ```sh
@@ -56,3 +63,5 @@ python -m pytest tests/direct -q
 npm ci
 npm run preflight
 ```
+
+Run `npm run verify` to check the deployed source, finalized receipts, all frontier entries, and the four budget and target queries. [GenVM lint and nine tests](https://github.com/moorisi/cache-shift/actions/runs/48614194241)

@@ -1,0 +1,143 @@
+{
+  "network": "studionet",
+  "revision": "3804599b97dfb835708199decf34ba67ead0c860",
+  "source_sha256": "bcc2ecb46220e38d6cd3a1d557affe382c1e99b136e3e448ee2138719d3ca4b8",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0x11C259d7830B2EfBF0B6EB34d0c826dB9C56569C",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0x85c0b64ce9450ca53ef3ecaac1143a71e36df8b0bec2bd3ea2bbd9b1bcfc090e",
+      "hash": "0x85c0b64ce9450ca53ef3ecaac1143a71e36df8b0bec2bd3ea2bbd9b1bcfc090e",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "record-cache-schedules",
+      "sender": "0xBEfDEa64AaA9C5e25481f09206cdCE01c9998D58",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x74aea908073b70dad0c5d6a8a8dae683baf4233c478e2a8b7e0bdce1875e6289",
+      "hash": "0x74aea908073b70dad0c5d6a8a8dae683baf4233c478e2a8b7e0bdce1875e6289",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "frontier": [
+          {
+            "fills": 0,
+            "hits": 0,
+            "masks": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "fills": 1,
+            "hits": 15516,
+            "masks": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "fills": 2,
+            "hits": 23619,
+            "masks": [
+              6,
+              6,
+              6,
+              6
+            ]
+          },
+          {
+            "fills": 3,
+            "hits": 24122,
+            "masks": [
+              3,
+              6,
+              6,
+              6
+            ]
+          }
+        ],
+        "key": "2025-01-02/2/GO-PY-RS-TS",
+        "pages": [
+          "GO",
+          "PY",
+          "RS",
+          "TS"
+        ],
+        "slots": 2,
+        "source": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/",
+        "start": "2025-01-02",
+        "traffic": [
+          [
+            2366,
+            2165,
+            1750,
+            1710
+          ],
+          [
+            4207,
+            4250,
+            3525,
+            3534
+          ],
+          [
+            1863,
+            2342,
+            2018,
+            1880
+          ],
+          [
+            679,
+            709,
+            511,
+            491
+          ]
+        ]
+      }
+    }
+  ],
+  "contract": "0x3BFFC1E6E0C6C888f5440Cc7987d85f78E09F407",
+  "readback": {
+    "two_fills": {
+      "fills": 2,
+      "hits": 23619,
+      "masks": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "three_fills": {
+      "fills": 3,
+      "hits": 24122,
+      "masks": [
+        3,
+        6,
+        6,
+        6
+      ]
+    },
+    "target_24000": {
+      "fills": 3,
+      "hits": 24122,
+      "masks": [
+        3,
+        6,
+        6,
+        6
+      ]
+    },
+    "target_24123": null
+  }
+}
